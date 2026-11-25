@@ -713,6 +713,23 @@ Compute sine.
 
 
 
+# `GetWindDirection`
+
+## Description
+
+Determines which way the wind is blowing; items such as EXP and health are
+blown-around by the wind by using this function.
+
+## Parameters
+
+None.
+
+## Return Value
+
+(Integer) The wind direction (see `Constants/WIND.md`).
+
+
+
 # `HitNpCharMap`
 
 ## Description
