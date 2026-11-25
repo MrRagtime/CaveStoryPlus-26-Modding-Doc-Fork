@@ -433,6 +433,30 @@ None.
 
 
 
+# `FindNpCharByCode`
+
+## Description
+
+Find the first NPC with a particular ID.
+
+## Parameters
+
+| Type    | Name          | Description                                          |
+|---------|---------------|------------------------------------------------------|
+| Integer | `code`        | The ID of the NPC to be found.                       |
+| Integer | `start_index` | Where in the NPC array to begin searching (0-based). |
+
+## Return Value
+
+(Integer) The index of the found NPC within `gNPC` (0-based).
+
+## See Also
+
+- `FindNpCharByEvent`
+- `gNPC`
+
+
+
 # `FindNpCharByEvent`
 
 ## Description
@@ -444,7 +468,7 @@ Find the first NPC with a particular event code.
 | Type    | Name          | Description                                          |
 |---------|---------------|------------------------------------------------------|
 | Integer | `code_event`  | The event code of the NPC to be found.               |
-| Boolean | `start_index` | Where in the NPC array to begin searching (0-based). |
+| Integer | `start_index` | Where in the NPC array to begin searching (0-based). |
 
 ## Return Value
 
@@ -452,6 +476,7 @@ Find the first NPC with a particular event code.
 
 ## See Also
 
+- `FindNpCharByCode`
 - `gNPC`
 
 
