@@ -132,6 +132,8 @@ multiple players, boss health is 1.5x higher.
 Indicates whether things like EXP, health, and ammunition should gravitate to
 the left, as they do in the Outer Wall and the Ironhead boss battle.
 
+Replaced by `GetWindDirection`, but kept around for backwards-compatibility.
+
 ## Parameters
 
 None.
