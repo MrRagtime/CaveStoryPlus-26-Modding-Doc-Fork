@@ -108,6 +108,23 @@ None.
 
 
 
+# `BackgroundBlowsItemsLeft`
+
+Indicates whether things like EXP, health, and ammunition should gravitate to
+the left, as they do in the Outer Wall and the Ironhead boss battle.
+
+Replaced by `GetWindDirection`, but kept around for backwards-compatibility.
+
+## Parameters
+
+None.
+
+## Return Value
+
+(Boolean) `true` if items should gravitate to the left, `false` otherwise.
+
+
+
 # `bossHPMultiply`
 
 ## Description
@@ -124,21 +141,6 @@ multiple players, boss health is 1.5x higher.
 ## Return Value
 
 (Integer) `value` scaled to account for the number of players.
-
-
-
-# `BackgroundBlowsItemsLeft`
-
-Indicates whether things like EXP, health, and ammunition should gravitate to
-the left, as they do in the Outer Wall and the Ironhead boss battle.
-
-## Parameters
-
-None.
-
-## Return Value
-
-(Boolean) `true` if items should gravitate to the left, `false` otherwise.
 
 
 
@@ -433,6 +435,30 @@ None.
 
 
 
+# `FindNpCharByCode`
+
+## Description
+
+Find the first NPC with a particular ID.
+
+## Parameters
+
+| Type    | Name          | Description                                          |
+|---------|---------------|------------------------------------------------------|
+| Integer | `code`        | The ID of the NPC to be found.                       |
+| Integer | `start_index` | Where in the NPC array to begin searching (0-based). |
+
+## Return Value
+
+(Integer) The index of the found NPC within `gNPC` (0-based).
+
+## See Also
+
+- `FindNpCharByEvent`
+- `gNPC`
+
+
+
 # `FindNpCharByEvent`
 
 ## Description
@@ -444,7 +470,7 @@ Find the first NPC with a particular event code.
 | Type    | Name          | Description                                          |
 |---------|---------------|------------------------------------------------------|
 | Integer | `code_event`  | The event code of the NPC to be found.               |
-| Boolean | `start_index` | Where in the NPC array to begin searching (0-based). |
+| Integer | `start_index` | Where in the NPC array to begin searching (0-based). |
 
 ## Return Value
 
@@ -452,6 +478,7 @@ Find the first NPC with a particular event code.
 
 ## See Also
 
+- `FindNpCharByCode`
 - `gNPC`
 
 
@@ -685,6 +712,23 @@ Compute sine.
 
 - `GetArktan`
 - `GetCos`
+
+
+
+# `GetWindDirection`
+
+## Description
+
+Determines which way the wind is blowing; items such as EXP and health are
+blown-around by the wind by using this function.
+
+## Parameters
+
+None.
+
+## Return Value
+
+(Integer) The wind direction (see `Constants/WIND.md`).
 
 
 
